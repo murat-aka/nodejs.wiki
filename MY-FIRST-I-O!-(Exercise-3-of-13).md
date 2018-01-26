@@ -45,4 +45,64 @@
   so using this method you'll end up with an array that has one more element  
   than the number of newlines.  
    
- ─────────────────────────────────────────────────────────────────────────────  
+ ───────────────────────────────────────────────────────────────
+
+## MY FIRST I/O! (Exercise 3 of 13)
+
+    /////////////////////////////////////////
+    /*  function exercise 2  MY FIRST I/O  */
+    /////////////////////////////////////////
+
+    function syncIO(){
+
+      var fs = require('fs'); // load file system module
+      var fFile = process.argv[2]; // read file path from args
+      var bufferObject = fs.readFileSync(fFile); // read file contents to the buffer
+      var strString = bufferObject.toString(); // convert file contents or the buffer object to string
+      var arrArray = strString.split('\n'); // divide new lines to array elements
+      var count = arrArray.length - 1; // count number of lines, note the last line doesnt end with new line i.e '\n'
+
+      console.log(count);
+    }
+
+    syncIO();
+
+
+
+Your submission results compared to the expected:
+
+                 ACTUAL                                 EXPECTED                
+────────────────────────────────────────────────────────────────────────────────
+
+   "41"                                ==    "41"                               
+   ""                                  ==    ""                                 
+
+────────────────────────────────────────────────────────────────────────────────
+
+ ✓ 
+
+ Submission results match expected
+
+ ✓ 
+
+ Used synchronous method: fs.readFileSync()
+
+ # PASS Your solution to MY FIRST I/O! passed!
+
+ Here's the official solution in case you want to compare notes:
+
+─────────────────────────────────────────────────────────────────────────────
+
+    var fs = require('fs')
+    
+    var contents = fs.readFileSync(process.argv[2])
+    var lines = contents.toString().split('\n').length - 1
+    console.log(lines)
+    
+    // note you can avoid the .toString() by passing 'utf8' as the
+    // second argument to readFileSync, then you'll get a String!
+    //
+    // fs.readFileSync(process.argv[2], 'utf8').split('\n').length - 1
+
+─────────────────────────────────────────────────────────────────────────────
+
