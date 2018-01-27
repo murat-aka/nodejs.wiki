@@ -1,6 +1,6 @@
 Welcome to the nodejs wiki!
 
-[BABY-STEPS-\(Exercise-2-of-13\)](https://github.com/murat-aka/nodejs/wiki/BABY-STEPS-\(Exercise-2-of-13\))
+[BABY-STEPS-\(Exercise-2-of-13\)](https://github.com/murat-aka/nodejs/wiki/2.-BABY-STEPS-\(Exercise-2-of-13\))
 
 [MY-FIRST-I-O! \(Exercise-3-of-13\)](https://github.com/murat-aka/nodejs/wiki/3.-MY-FIRST-I-O!----------\(Exercise-3-of-13\))
 
