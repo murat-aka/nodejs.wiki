@@ -1,11 +1,19 @@
 Welcome to the nodejs wiki!
 
-[BABY-STEPS-\(Exercise-2-of-13\)](https://github.com/murat-aka/nodejs/wiki/2.-BABY-STEPS-\(Exercise-2-of-13\))
+[02. BABY-STEPS](https://github.com/murat-aka/nodejs/wiki/02.-BABY-STEPS)
 
-[MY-FIRST-I-O! \(Exercise-3-of-13\)](https://github.com/murat-aka/nodejs/wiki/3.-MY-FIRST-I-O!----------\(Exercise-3-of-13\))
+[03. MY-FIRST-I-O!](https://github.com/murat-aka/nodejs/wiki/03.-MY-FIRST-I-O!)
 
-[MY-FIRST-ASYNC-I-O! \(Exercise-4-of-13\)](https://github.com/murat-aka/nodejs/wiki/4.-MY-FIRST-ASYNC-I-O!-\(Exercise-4-of-13\))
+[04. MY-FIRST-ASYNC-I-O!](https://github.com/murat-aka/nodejs/wiki/04.-MY-FIRST-ASYNC-I-O!)
 
-[FILTERED-LS \(Exercise-5-of-13\)](https://github.com/murat-aka/nodejs/wiki/5.-FILTERED-LS-\(Exercise-5-of-13\))
+[05. FILTERED-LS](https://github.com/murat-aka/nodejs/wiki/05.-FILTERED-LS)
 
-[MAKE-IT-MODULAR \(Exercise-6-of-13\)](https://github.com/murat-aka/nodejs/wiki/6.-MAKE-IT-MODULAR-\(Exercise-6-of-13\))
+[06. MAKE-IT-MODULAR](https://github.com/murat-aka/nodejs/wiki/06.-MAKE-IT-MODULAR)
+
+[07. HTTP CLIENT](https://github.com/murat-aka/nodejs/wiki/07.-HTTP-CLIENT)
+
+[08. HTTP COLLECT](https://github.com/murat-aka/nodejs/wiki/08.-HTTP-COLLECT)
+
+[09. JUGGLING ASYNC](https://github.com/murat-aka/nodejs/wiki/09.-JUGGLING-ASYNC)
+
+[10. TIME SERVER](https://github.com/murat-aka/nodejs/wiki/10.-TIME-SERVER)
