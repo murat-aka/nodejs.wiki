@@ -17,3 +17,9 @@ Welcome to the nodejs wiki!
 [09. JUGGLING ASYNC](https://github.com/murat-aka/nodejs/wiki/09.-JUGGLING-ASYNC)
 
 [10. TIME SERVER](https://github.com/murat-aka/nodejs/wiki/10.-TIME-SERVER)
+
+[11. HTTP FILE SERVER](https://github.com/murat-aka/nodejs/wiki/11.-HTTP-FILE-SERVER)
+
+[12. HTTP UPPERCASERER](https://github.com/murat-aka/nodejs/wiki/12.-HTTP-UPPERCASERER)
+
+[13. HTTP JSON API SERVER](https://github.com/murat-aka/nodejs/wiki/13.-HTTP-JSON-API-SERVER)
